@@ -1,16 +1,30 @@
-## Hi there 👋
+# Sup, I'm ZoeHorton32437 🔐
 
-<!--
-**ZoeHorton32437/ZoeHorton32437** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · Lua
 
-Here are some ideas to get you started:
+**Things I build with:** Python & Django, Python, Go & Rust, TypeScript, JavaScript & React, Ruby, Java, Zig
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off the clock
+
+- ⚡ I still keep a TODO.txt.
+
+### Languages
+
+- Speaks Mandarin, Swedish & a bit of Bulgarian
+
+### Currently
+
+- 🔨 Building a browser extension
+- 🧪 Exploring automation
+
+### A few things about me
+
+- ⚡ Into kernel hacking and guitar
+- 🌱 Learning Dutch and Croatian
+- 🔭 Currently building a browser extension
+- 📍 Based in Dresden Germany
+
+### When I'm not coding
+
+- Into mechanical keyboards
+- Happiest with a coffee and a blank page
